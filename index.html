@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather Mood journal</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Fleur+De+Leah&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fleur+De+Leah&family=Coming+Soon&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <main class="container">
+    <section class="hero">
+      <h1>SkyLog</h1>
+      <p>A live emotional weather journal powered by OpenWeather.</p>
+
+      <div class="search-box">
+        <input type="text" id="cityInput" placeholder="Enter city, ex: New York" />
+        <button onclick="getWeather()">Check Mood</button>
+      </div>
+    </section>
+
+    <section class="weather-card">
+      <h2 id="cityName">Your City</h2>
+      <p id="temperature">--°C</p>
+      <p id="condition">Weather condition will appear here</p>
+      <p id="moodText">Mood: waiting for weather...</p>
+    </section>
+
+    <section class="mood-input">
+      <h2>How does this weather make you feel?</h2>
+      <label for="imageInput" class="file-label">Upload Your Sky Mood Image</label>
+<input type="file" id="imageInput" accept="image/*">
+
+      <select id="userMood">
+        <option>Calm</option>
+        <option>Happy</option>
+        <option>Sad</option>
+        <option>Unmotivated</option>
+        <option>Inspired</option>
+        <option>Cozy</option>
+      </select>
+
+      <textarea id="note" placeholder="Write a short mood note..."></textarea>
+
+      <button onclick="addMood()">Submit Mood</button>
+    </section>
+
+    <section class="feed">
+      <h2>Community Mood Feed</h2>
+      <div id="moodFeed"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
